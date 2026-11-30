@@ -1,4 +1,4 @@
-# The-Backend-Gate-Demo-Game
+# The Backend Gate Demo Game
 
 An open-source demo game built in C++ [Add a short 1-sentence description of what the game is about, e.g., exploring liminal spaces / backrooms].
 
