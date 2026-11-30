@@ -136,23 +136,3 @@ target_link_libraries(idk
 )
 set_target_properties(idk PROPERTIES OUTPUT_NAME thebackendgatedemo)
 garrycat_configure_static_exe(idk)
-
-# Map Editor Executable (bin/mapeditor.exe)
-add_executable(mapeditor WIN32
-    mapeditor/src/main.cpp
-)
-target_link_libraries(mapeditor
-    PRIVATE
-        engine
-        d3d11
-        d3dcompiler
-        comdlg32
-        user32
-        gdi32
-)
-set_target_properties(mapeditor PROPERTIES
-    RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin"
-    RUNTIME_OUTPUT_DIRECTORY_DEBUG "${CMAKE_BINARY_DIR}/bin"
-    RUNTIME_OUTPUT_DIRECTORY_RELEASE "${CMAKE_BINARY_DIR}/bin"
-)
-garrycat_configure_static_exe(mapeditor)
